@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "turbo-task-manager",
   "private": true,
   "scripts": {
     "build": "turbo run build",
